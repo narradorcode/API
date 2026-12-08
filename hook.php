@@ -1,11 +1,7 @@
 <?php
 
-function plugin_companyintegration_install(): bool
-{
-    return true;
+if (!defined('GLPI_ROOT')) {
+    define('GLPI_ROOT', dirname(__DIR__, 2));
 }
 
-function plugin_companyintegration_uninstall(): bool
-{
-    return true;
-}
+require_once __DIR__ . '/setup.php';
